@@ -1,0 +1,107 @@
+{
+  "Pepper__bell___Bacterial_spot": {
+    "name": "Pepper Bell Bacterial Spot",
+    "type": "bacterial",
+    "symptoms": "Small, water-soaked spots on leaves that become brown and necrotic. Circular spots with light brown centers on fruits.",
+    "causes": "Caused by the bacterium Xanthomonas campestris pv. vesicatoria. Spread through water, wind, and contaminated tools.",
+    "treatment": "Remove infected plants. Apply copper-based fungicides. Practice crop rotation. Ensure proper spacing for air circulation."
+  },
+  "Pepper__bell___healthy": {
+    "name": "Healthy Pepper Bell",
+    "type": "healthy",
+    "symptoms": "No visible signs of disease. Green, firm leaves and fruits.",
+    "causes": "Proper care and absence of pathogens.",
+    "treatment": "Continue regular watering and fertilization schedule."
+  },
+  "Potato___Early_blight": {
+    "name": "Potato Early Blight",
+    "type": "fungal",
+    "symptoms": "Dark spots with concentric rings on leaves. Yellowing and death of lower leaves.",
+    "causes": "Caused by Alternaria solani fungus. Favored by warm, humid conditions.",
+    "treatment": "Apply fungicides containing chlorothalonil. Remove affected leaves. Practice crop rotation."
+  },
+  "Potato___Late_blight": {
+    "name": "Potato Late Blight",
+    "type": "fungal",
+    "symptoms": "Water-soaked lesions on leaves. White fungal growth on undersides. Brown rot of tubers.",
+    "causes": "Caused by Phytophthora infestans. Thrives in cool, wet conditions.",
+    "treatment": "Apply fungicides preventively. Destroy infected plants. Store tubers in dry conditions."
+  },
+  "Potato___healthy": {
+    "name": "Healthy Potato",
+    "type": "healthy",
+    "symptoms": "No visible signs of disease. Green leaves and healthy tubers.",
+    "causes": "Proper care and absence of pathogens.",
+    "treatment": "Continue regular watering and hilling practices."
+  },
+  "Tomato_Bacterial_spot": {
+    "name": "Tomato Bacterial Spot",
+    "type": "bacterial",
+    "symptoms": "Small, dark, water-soaked spots on leaves, stems, and fruits. Yellow halos around spots.",
+    "causes": "Caused by Xanthomonas campestris pv. vesicatoria. Spread by splashing water and contaminated tools.",
+    "treatment": "Remove infected plants. Apply copper-based bactericides. Avoid overhead irrigation."
+  },
+  "Tomato_Early_blight": {
+    "name": "Tomato Early Blight",
+    "type": "fungal",
+    "symptoms": "Dark spots with target-like concentric rings on lower leaves. Leaf yellowing and drop.",
+    "causes": "Caused by Alternaria solani fungus. Worsened by warm, humid weather.",
+    "treatment": "Apply fungicides containing chlorothalonil. Mulch around plants. Prune lower branches."
+  },
+  "Tomato_Late_blight": {
+    "name": "Tomato Late Blight",
+    "type": "fungal",
+    "symptoms": "Large, dark, water-soaked lesions on leaves and stems. White mold on leaf undersides.",
+    "causes": "Caused by Phytophthora infestans. Spreads rapidly in cool, wet conditions.",
+    "treatment": "Remove infected plants immediately. Apply preventive fungicides. Improve air circulation."
+  },
+  "Tomato_Leaf_Mold": {
+    "name": "Tomato Leaf Mold",
+    "type": "fungal",
+    "symptoms": "Pale green to yellow spots on upper leaf surfaces. Olive-green to brown mold on undersides.",
+    "causes": "Caused by Passalora fulva fungus. Thrives in high humidity with poor ventilation.",
+    "treatment": "Improve greenhouse ventilation. Apply fungicides containing chlorothalonil. Space plants adequately."
+  },
+  "Tomato_Septoria_leaf_spot": {
+    "name": "Tomato Septoria Leaf Spot",
+    "type": "fungal",
+    "symptoms": "Small, circular spots with gray centers and dark borders on leaves. Yellowing and leaf drop.",
+    "causes": "Caused by Septoria lycopersici fungus. Spread by water splashing and wind.",
+    "treatment": "Remove infected leaves. Apply fungicides containing chlorothalonil. Mulch to reduce splash."
+  },
+  "Tomato_Spider_mites_Two_spotted_spider_mite": {
+    "name": "Tomato Spider Mites",
+    "type": "pest",
+    "symptoms": "Fine stippling on leaves. Fine webbing on undersides. Leaves turn yellow and drop.",
+    "causes": "Two-spotted spider mites thrive in hot, dry conditions. Rapid reproduction in stressed plants.",
+    "treatment": "Increase humidity. Spray with insecticidal soap or neem oil. Introduce beneficial predators."
+  },
+  "Tomato__Target_Spot": {
+    "name": "Tomato Target Spot",
+    "type": "fungal",
+    "symptoms": "Large, bull's-eye target-like spots on leaves and stems. Concentric rings in brown spots.",
+    "causes": "Caused by Corynespora cassiicola fungus. Favored by warm, wet conditions.",
+    "treatment": "Apply fungicides containing chlorothalonil. Remove infected plant parts. Improve air circulation."
+  },
+  "Tomato__Tomato_YellowLeaf__Curl_Virus": {
+    "name": "Tomato Yellow Leaf Curl Virus",
+    "type": "viral",
+    "symptoms": "Upward cupping of leaves. Stunted growth. Yellowing between leaf veins. Reduced fruit production.",
+    "causes": "Transmitted by whiteflies. More severe in warm weather with high whitefly populations.",
+    "treatment": "Control whiteflies with yellow sticky traps. Remove infected plants. Plant resistant varieties."
+  },
+  "Tomato__Tomato_mosaic_virus": {
+    "name": "Tomato Mosaic Virus",
+    "type": "viral",
+    "symptoms": "Mottled light and dark green patches on leaves. Stunted growth. Misshapen fruits.",
+    "causes": "Spread by contact with infected plants, tools, or hands. Survives on surfaces for months.",
+    "treatment": "Remove infected plants. Disinfect tools regularly. Wash hands thoroughly after handling plants."
+  },
+  "Tomato_healthy": {
+    "name": "Healthy Tomato",
+    "type": "healthy",
+    "symptoms": "No visible signs of disease. Green leaves and healthy fruit development.",
+    "causes": "Proper care and absence of pathogens.",
+    "treatment": "Continue regular watering, fertilization, and pruning schedule."
+  }
+}

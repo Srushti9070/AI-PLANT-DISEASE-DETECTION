@@ -1,0 +1,16 @@
+crop_disease_env/
+dataset/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.env
+.DS_Store
+
+model/*.h5
